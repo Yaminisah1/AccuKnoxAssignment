@@ -1,0 +1,67 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.out/
+coverage/
+
+# Vite / bundlers / caches
+.vite/
+.cache/
+.parcel-cache/
+.rollup.cache
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Lockfiles - usually you want to keep lockfiles committed, so these are commented out
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Misc caches
+.cache-loader
+.eslintcache
+
+# Storybook
+.storybook/out
+
+# Deployment / hosting config (ignore local build artifacts)
+.vercel/
+netlify/
+.surge/
+firebase-debug.log
+
+# Optional: local OS-specific files
+*.swp
+*.swo
+
+# Optional: local generated assets
+*.zip
+*.tgz
